@@ -1,0 +1,13 @@
+# Python sanal ortam ve cache
+.venv/
+__pycache__/
+*.pyc
+
+# Cikti ve girdi verisi (yerelde kalsin, GitHub'a gitmesin)
+fiyatlar.csv
+fiyat çekme - Sayfa1.csv
+*.local.csv
+
+# Alakasiz / yerel
+lancedb/
+.DS_Store

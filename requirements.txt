@@ -1,0 +1,6 @@
+httpx
+selectolax
+charset-normalizer
+undetected-chromedriver
+setuptools  ; python_version >= "3.12"  # uc distutils shim icin
+pandas
